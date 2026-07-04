@@ -166,7 +166,7 @@ You can copy and paste these test cases directly into the playground UI at http:
    git add .
    git commit -m "Initial commit: scheme-finder-agent ADK agent"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/scheme-finder-agent.git
+   git remote add origin https://github.com/sairaghunadh2006/scheme-finder-agent.git
    git push -u origin main
    ```
 
